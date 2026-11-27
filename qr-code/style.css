@@ -1,0 +1,66 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
+
+:root {
+    --white: hsl(0, 0%, 100%);
+
+    --slate-300: hsl(212, 45%, 89%);
+    --slate-500: hsl(216, 15%, 48%);
+    --slate-900: hsl(218, 44%, 22%);
+
+    --weight-400: 400;
+    --weight-700: 700;
+
+    --font: "Outfit", sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--slate-300);
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: var(--white);
+    max-width: 20rem;
+    padding: 1.25rem;
+    border-radius: 1.5rem;
+    box-shadow: hsl(216, 15%, 48%, 0.2) 0px 8px 24px;
+}
+
+.text {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin: 1rem 1rem 1.5rem 1rem;
+}
+
+img {
+    width: 100%;
+    border-radius: 1rem;
+}
+
+h1,
+p {
+    font-family: var(--font);
+    text-align: center;
+}
+
+h1 {
+    font-size: 1.25rem;
+    font-weight: var(--weight-700);
+    color: var(--slate-900);
+}
+
+p {
+    font-size: 0.938rem;
+    font-weight: var(--weight-400);
+    color: var(--slate-500);
+}

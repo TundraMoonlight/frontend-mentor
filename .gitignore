@@ -1,0 +1,17 @@
+*.sketch
+*.fig
+*.xd
+
+/node_modules
+/.pnp
+.pnp.js
+yarn.debug.log*
+yarn.error.log*
+npm-debug.log*
+
+/.idea
+/.vscode
+*.swp
+*.swo
+
+order-summary/
